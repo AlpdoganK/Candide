@@ -1,0 +1,21 @@
+# KiCad: personal/local state
+*.kicad_prl
+fp-info-cache
+
+# KiCad: backups, autosaves and lock files
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.bck
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*~
+~*.lck
+\#auto_saved_files\#
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
