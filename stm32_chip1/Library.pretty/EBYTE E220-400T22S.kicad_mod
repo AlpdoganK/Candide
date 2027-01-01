@@ -599,7 +599,7 @@
 		(uuid "d48ba1cc-2429-4dc8-9663-5151372142fc")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Alp/Downloads/E220-400T22S.STEP"
+	(model "${KIPRJMOD}/E220-400T22S.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

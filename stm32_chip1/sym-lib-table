@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "magnetometer") (type "KiCad") (uri "${KIPRJMOD}/magnetometer.kicad_sym") (options "") (descr ""))
 	(lib (name "ST LD39200PU33R") (type "KiCad") (uri "${KIPRJMOD}/LD39200PU33R.kicad_sym") (options "") (descr ""))
+	(lib (name "DroneLib") (type "KiCad") (uri "${KIPRJMOD}/DroneLib.kicad_sym") (options "") (descr ""))
 )
